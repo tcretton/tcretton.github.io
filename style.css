@@ -306,9 +306,9 @@ h1 {
 .porque p { margin: 0; color: var(--ink-soft); }
 
 /* Menu do início com todos os apps: no celular vira faixa que rola para o lado */
-.masthead nav.nav-apps { gap: clamp(14px, 2vw, 24px); }
+.masthead nav.nav-apps { gap: 16px; }
 .nav-apps a { white-space: nowrap; }
-@media (max-width: 1023px) {
+@media (max-width: 1119px) {
   .masthead-apps .masthead-inner { flex-wrap: wrap; gap: 0 24px; }
   .masthead-apps .logo { margin: 16px 0 4px; }
   .masthead nav.nav-apps {
